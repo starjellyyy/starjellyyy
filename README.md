@@ -1,6 +1,6 @@
 <p align="center">s𝗍ᥲrȷᥱᥣᥣᥡ</p>
 
-![bombya](https://files.catbox.moe/lhegql.jpg) 
+![carman](https://files.catbox.moe/hgy6n6.gif) 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=starjelly&color=b8c0ff)
 
@@ -16,4 +16,4 @@ my project sekai user ID is 630706423069216780 ! (japaneese) pls add me :)
 
 this is facty dancing aren't they talented? 
 
-![facty](https://files.catbox.moe/g9vay2.gif) <p align="right">![facty they](https://files.catbox.moe/seu71q.png)</p>
+![facty](https://files.catbox.moe/g9vay2.gif)
