@@ -1,7 +1,6 @@
 <p align="center">s𝗍ᥲrȷᥱᥣᥣᥡ</p>
 
-<p align="center"> ![carman](https://files.catbox.moe/hgy6n6.gif) </p>
-
+![carman](https://files.catbox.moe/hgy6n6.gif) 
 ![Profile Views](https://komarev.com/ghpvc/?username=starjelly&color=b8c0ff)
 
 <p align="center">mᥲrᥴһ 15</p>
